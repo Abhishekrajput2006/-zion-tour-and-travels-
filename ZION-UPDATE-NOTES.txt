@@ -1,0 +1,16 @@
+Zion Tour And Travel website update (v5)
+========================================
+What changed
+- Enquiry form now sends to WhatsApp (not email). After the visitor fills Name, Phone, Destination
+  and Message, WhatsApp opens with the full message ready to send.
+- WhatsApp number is set in ONE place: scripts/zion.js, first line of the form code (const WA='91961281264').
+  PLEASE CHECK this number: it has only 9 digits after 91. Indian numbers have 10 digits.
+- Clicking any service (Services menu, Visa Services, Flight & Hotel Bookings, Group & Corporate Travel,
+  in the header, mobile menu and footer) opens the enquiry form for that service.
+  Home page cards (Visa Assistance, Customised Tour Packages, International Tour Packages,
+  Family holidays, Honeymoons, Pilgrimages, Group tours) also open the form.
+- The newsletter box also goes to WhatsApp.
+- Animations on every page: header and dropdown, logo hover, button shine and lift, card lift,
+  photo zoom, link underline, table rows, FAQ, form focus, popup open and tick, scroll entrance for
+  sections/cards/photos. Touch screens get a press effect. Reduced-motion users see none.
+- Mobile header: logo with the name "Zion Tour & Travel" on its right.

@@ -1,0 +1,2 @@
+Every page is now its own static HTML file (no SPA rewrite needed). Upload the folder contents to hosting.
+Forms open the visitor's email app. Please review policy, blog and destination text before going live.
